@@ -1,0 +1,6 @@
+nflreadpy
+pandas
+pyarrow
+scikit-learn
+xgboost
+matplotlib
